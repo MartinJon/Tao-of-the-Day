@@ -31,7 +31,7 @@
         distribution_type: app_store
         bundle_identifier: com.martinjon.taoapp
       flutter: 3.38.10
-      xcode: latest
+      xcode: 26.4
       cocoapods: default
     scripts:
       - name: Apply Codemagic signing profiles
